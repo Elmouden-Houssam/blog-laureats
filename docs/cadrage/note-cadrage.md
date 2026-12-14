@@ -74,4 +74,4 @@ Toute modification du périmètre devra être validée par le Product Owner.
 
 ## 7. Validation
 
-**Cette note de cadrage devra être relue et validée par le Product Owner avant le début du développement.
+Cette note de cadrage devra être relue et validée par le Product Owner avant le début du développement.
