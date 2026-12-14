@@ -71,3 +71,7 @@ Toute modification du périmètre devra être validée par le Product Owner.
 | Retard des sprints | Prioriser et décomposer les tâches. |
 | Évolution du périmètre | Faire valider les changements par le Product Owner. |
 | Problèmes de sécurité | Protéger les accès et contrôler les autorisations. |
+
+## 7. Validation
+
+**Cette note de cadrage devra être relue et validée par le Product Owner avant le début du développement.
