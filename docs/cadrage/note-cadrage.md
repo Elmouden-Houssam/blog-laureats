@@ -2,8 +2,8 @@
 
 **Projet :** Blog des Lauréats  
 **Établissement :** Solicode Tanger  
-**Référent pédagogique :** ESSARRAJ Fouad  
-**Product Owner :** Groupe 1
+**Référent pédagogique :** ES-SARRAJ Fouad  
+**Product Owner :** ES-SARRAJ Fouad (Formateur)
 
 ## 1. Contexte et Enjeux
 
