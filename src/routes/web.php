@@ -1,10 +1,7 @@
 <?php
 
-use App\Http\Controllers\HelloWorldController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+use App\Http\Controllers\SommeController;
 
-Route::get('/hello', [HelloWorldController::class, 'index'])->name('hello');
+Route::get('/somme/{x}/{y}', [SommeController::class, 'index']);
